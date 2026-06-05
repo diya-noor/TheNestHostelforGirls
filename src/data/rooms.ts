@@ -1,0 +1,88 @@
+import { Room } from "@/types";
+
+export const rooms: Room[] = [
+  {
+    id: 1,
+    type: "Single Seater",
+    emoji: "🛏️",
+    price: 25000,
+    priceUnit: "/month",
+    image: "/AC.jpeg",
+    available: true,
+    description:
+      "Your personal sanctuary — private, peaceful, and perfect for focused students and working professionals who value their own space.",
+    features: [
+      "Private Room",
+      "Personal Wardrobe",
+      "Study Desk & Chair",
+      "AC & Heater",
+      "Attached Washroom Option",
+      "High-Speed WiFi",
+    ],
+    badge: "Most Popular",
+    badgeColor: "gold",
+  },
+  {
+    id: 2,
+    type: "Double Seater",
+    emoji: "🛏️🛏️",
+    price: 22000,
+    priceUnit: "/person/month",
+    image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800",
+    available: true,
+    description:
+      "Share the journey with a trusted roommate. Spacious, bright, and designed for harmonious living with ample personal space for both.",
+    features: [
+      "2 Single Beds",
+      "2 Personal Wardrobes",
+      "2 Study Desks",
+      "AC & Heater",
+      "Shared Washroom",
+      "High-Speed WiFi",
+    ],
+    badge: "Best Value",
+    badgeColor: "green",
+  },
+  {
+    id: 3,
+    type: "Triple Seater",
+    emoji: "🛏️🛏️🛏️",
+    price: 18000,
+    priceUnit: "/person/month",
+    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800",
+    available: true,
+    description:
+      "Build friendships that last a lifetime. Our triple rooms foster community spirit and shared memories in a spacious shared setting.",
+    features: [
+      "3 Single Beds",
+      "Individual Lockers",
+      "3 Study Desks",
+      "Fan & Heater",
+      "Shared Washroom",
+      "WiFi Included",
+    ],
+    badge: "Budget Friendly",
+    badgeColor: "blue",
+  },
+  {
+    id: 4,
+    type: "Quad Seater",
+    emoji: "🛏️×4",
+    price: 15000,
+    priceUnit: "/person/month",
+    image: "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800",
+    available: false,
+    description:
+      "The most economical choice — ideal for a group of friends or classmates who want to stay together without breaking the bank.",
+    features: [
+      "4 Single Beds",
+      "Shared Storage & Lockers",
+      "Common Study Area",
+      "Fan",
+      "Shared Washroom",
+      "WiFi Included",
+    ],
+    badge: "Economical",
+    badgeColor: "amber",
+  },
+];
