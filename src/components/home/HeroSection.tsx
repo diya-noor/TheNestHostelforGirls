@@ -6,7 +6,7 @@ import { ArrowDown, Shield, Users, Star } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { getWhatsAppUrl, WHATSAPP_MESSAGE } from "@/lib/utils";
 
-const words = ["Welcome", "to", "Nest", "Girls", "Hostel"];
+const words = ["The", "Nest", "Hostel", "for", "Girls"];
 
 const chips = [
   { icon: <Users size={14} />, label: "200+ Residents" },
