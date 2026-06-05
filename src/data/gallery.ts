@@ -3,32 +3,38 @@ import { GalleryImage } from "@/types";
 export const galleryImages: GalleryImage[] = [
   {
     src: "/AC.jpeg",
-    alt: "AC Room - Single Seater",
+    alt: "AC Single Room",
     category: "rooms",
     span: "tall",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1520277739336-7bf67f0f7fef?w=600",
+    alt: "Hostel Dorm - Single Beds",
+    category: "rooms",
+    span: "normal",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600",
+    alt: "Double Seater Room - Single Beds",
+    category: "rooms",
+    span: "normal",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1574643156929-51fa098b0394?w=600",
+    alt: "Quad Seater Dorm Room",
+    category: "rooms",
+    span: "tall",
+  },
+  {
+    src: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=600",
+    alt: "Single Seater with Study Desk",
+    category: "rooms",
+    span: "normal",
   },
   {
     src: "/hostel-menu.jpeg",
     alt: "Hostel Meal Menu",
     category: "common",
-    span: "normal",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600",
-    alt: "Double Seater Room",
-    category: "rooms",
-    span: "normal",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600",
-    alt: "Triple Seater Room Interior",
-    category: "rooms",
-    span: "normal",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=600",
-    alt: "Quad Seater Shared Room",
-    category: "rooms",
     span: "normal",
   },
   {
@@ -44,8 +50,8 @@ export const galleryImages: GalleryImage[] = [
     span: "normal",
   },
   {
-    src: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600",
-    alt: "Fully Equipped Shared Kitchen",
+    src: "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=600",
+    alt: "Shared Kitchen with Fridge",
     category: "common",
     span: "normal",
   },

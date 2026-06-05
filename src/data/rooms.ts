@@ -28,7 +28,7 @@ export const rooms: Room[] = [
     emoji: "🛏️🛏️",
     price: 22000,
     priceUnit: "/person/month",
-    image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800",
+    image: "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800",
     available: true,
     description:
       "Share the journey with a trusted roommate. Spacious, bright, and designed for harmonious living with ample personal space for both.",
@@ -49,7 +49,7 @@ export const rooms: Room[] = [
     emoji: "🛏️🛏️🛏️",
     price: 18000,
     priceUnit: "/person/month",
-    image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800",
+    image: "https://images.unsplash.com/photo-1520277739336-7bf67f0f7fef?w=800",
     available: true,
     description:
       "Build friendships that last a lifetime. Our triple rooms foster community spirit and shared memories in a spacious shared setting.",
@@ -70,7 +70,7 @@ export const rooms: Room[] = [
     emoji: "🛏️×4",
     price: 15000,
     priceUnit: "/person/month",
-    image: "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800",
+    image: "https://images.unsplash.com/photo-1574643156929-51fa098b0394?w=800",
     available: false,
     description:
       "The most economical choice — ideal for a group of friends or classmates who want to stay together without breaking the bank.",
