@@ -140,7 +140,7 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex gap-3 text-sm text-slate-400">
                 <MapPin size={15} className="text-orange-400 mt-0.5 shrink-0" />
-                <span>House 498, Street 39, Sector C, PWD Colony, Islamabad</span>
+                <span>House 498, Street 39, Block C, Near Gourmet Backers, PWD Housing Society, Islamabad</span>
               </li>
               <li>
                 <a
@@ -149,6 +149,15 @@ export default function Footer() {
                 >
                   <Phone size={15} className="text-orange-400 shrink-0" />
                   +92 329 578 7380
+                </a>
+              </li>
+              <li>
+                <a
+                  href="tel:+923295447883"
+                  className="flex gap-3 text-sm text-slate-400 hover:text-orange-300 transition-colors"
+                >
+                  <Phone size={15} className="text-orange-400 shrink-0" />
+                  +92 329 544 7883
                 </a>
               </li>
               <li>

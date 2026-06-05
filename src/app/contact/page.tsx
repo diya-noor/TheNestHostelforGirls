@@ -15,14 +15,20 @@ const contactDetails = [
   {
     icon: <MapPin size={18} className="text-orange-400" />,
     label: "Address",
-    value: "House 498, Street 39, Sector C, PWD Colony, Islamabad, Pakistan",
+    value: "House 498, Street 39, Block C, Near Gourmet Backers, PWD Housing Society, Islamabad",
     href: undefined,
   },
   {
     icon: <Phone size={18} className="text-orange-400" />,
-    label: "Phone",
+    label: "Phone 1",
     value: "+92 329 578 7380",
     href: "tel:+923295787380",
+  },
+  {
+    icon: <Phone size={18} className="text-orange-400" />,
+    label: "Phone 2",
+    value: "+92 329 544 7883",
+    href: "tel:+923295447883",
   },
   {
     icon: <Mail size={18} className="text-orange-400" />,
